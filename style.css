@@ -64,5 +64,20 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2rem 
 footer .logo{color:#fff}footer p{margin-top:.9rem;color:#dcefee;font-size:1rem}
 footer ul{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.25rem 1.75rem}footer li a{display:inline-flex;align-items:center;min-height:2.75rem}
 @media (max-width:56rem){.hero .wrap,.what .wrap,.spaces,.split{grid-template-columns:1fr}nav{margin-left:0}.scene{max-height:26rem}}
+.narrow{display:none}
+/* phones, and anyone zoomed in a lot: one header row, one main button, wider cards. The section links move to the footer. */
+@media (max-width:40rem){
+.wrap{width:min(100% - 2.25rem,74rem)}
+header .wrap{padding-block:.9rem;gap:.5rem 1rem}.logo svg{height:2.6rem}header nav{margin-left:auto}header nav ul{gap:.25rem 1.1rem}
+header .sec,.actions .line{display:none}.narrow{display:list-item}
+header .go a{background:var(--ocean);color:#fff;border-radius:2rem;padding-inline:1.15rem;font-weight:600}
+.hero .wrap{padding-block:1.5rem 2.5rem;gap:2.25rem}h1{font-size:clamp(2.75rem,14.4vw,5rem)}.lead{margin-top:1.1rem}.actions{margin-top:1.6rem}
+.actions .btn,.units .btn,#tenants .btn{width:100%}
+.what .wrap{padding-block:2.75rem;gap:1.5rem}.what .intro p{margin-top:.9rem}.jobs li{padding-block:1.25rem}
+.band{padding-block:2.75rem}.spaces{margin-top:1.5rem;gap:1rem}.space{padding:1.25rem .9rem .9rem;border-radius:1.4rem}.space h3{padding-inline:.4rem}
+.units{gap:.75rem;margin-top:.25rem}.units li{padding:1.2rem 1.25rem 1.25rem}.units .rent{margin-top:.5rem}
+.split{gap:1.75rem}.urgent{padding:1.25rem 1.35rem}.text-us{padding:1.4rem 1.35rem}.phone{font-size:clamp(2.1rem,11.6vw,4rem)}
+footer .wrap{padding-block:2.25rem;gap:1rem}footer ul{gap:0 1.5rem}
+}
 @media (forced-colors:active){.btn,.space,.units li,.urgent,.text-us{border:1px solid}}
 @media print{.scene,.awning,nav,.skip{display:none}*{color:#000!important;background:none!important}}
